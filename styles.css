@@ -815,3 +815,5 @@ body:not(.compact-device) .email-recipient-alert-actions .btn{padding:7px 10px}
 body:not(.compact-device) .friday-row.missing-email-recipient{background:#fffaf0;box-shadow:inset 4px 0 #d88a13}
 body:not(.compact-device) .email-recipient-warning-icon{width:17px;height:17px;margin-left:7px;background:#f3d28b;color:#684300;font-size:11px;vertical-align:1px}
 @media(max-width:900px){body:not(.compact-device) .email-recipient-alert{align-items:flex-start;flex-wrap:wrap}body:not(.compact-device) .email-recipient-alert-actions{margin-left:36px}}
+
+body:not(.compact-device) .friday-row.missing-email-recipient{padding-left:14px}
