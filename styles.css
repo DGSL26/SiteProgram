@@ -803,3 +803,15 @@ body.read-only-role .branch-task-number{pointer-events:none;cursor:default!impor
 
 /* On desktop, the right-hand Fit button already covers this zoom label. */
 body:not(.compact-device) .site-map-controls #siteMapZoomValue{display:none!important}
+
+/* Email schedule recipient reminders and persistent row warnings (desktop view). */
+body:not(.compact-device) .email-recipient-alert{display:flex;align-items:center;gap:12px;margin:0 0 12px;padding:12px 14px;border:1px solid #efc66c;border-left:4px solid #d88a13;border-radius:8px;background:#fff6df;color:#624000}
+body:not(.compact-device) .email-recipient-alert-icon,body:not(.compact-device) .email-recipient-warning-icon{display:inline-grid;place-items:center;flex:none;border-radius:50%;font-weight:800}
+body:not(.compact-device) .email-recipient-alert-icon{width:24px;height:24px;background:#f4d38b;color:#654300}
+body:not(.compact-device) .email-recipient-alert-copy{display:grid;gap:2px;flex:1;min-width:0}
+body:not(.compact-device) .email-recipient-alert-copy span{font-size:12px;line-height:1.45}
+body:not(.compact-device) .email-recipient-alert-actions{display:flex;gap:7px;flex:none}
+body:not(.compact-device) .email-recipient-alert-actions .btn{padding:7px 10px}
+body:not(.compact-device) .friday-row.missing-email-recipient{background:#fffaf0;box-shadow:inset 4px 0 #d88a13}
+body:not(.compact-device) .email-recipient-warning-icon{width:17px;height:17px;margin-left:7px;background:#f3d28b;color:#684300;font-size:11px;vertical-align:1px}
+@media(max-width:900px){body:not(.compact-device) .email-recipient-alert{align-items:flex-start;flex-wrap:wrap}body:not(.compact-device) .email-recipient-alert-actions{margin-left:36px}}
