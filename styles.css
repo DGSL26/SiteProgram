@@ -917,3 +917,6 @@ body:not(.compact-device) .task-row .task-reason-cell{display:flex!important;jus
 body.role-interactive_viewer .interactive-readonly-save{background:#e7ebef!important;border-color:#d4dbe1!important;color:#8994a0!important;box-shadow:none!important;filter:grayscale(1);opacity:.62!important;cursor:not-allowed!important;pointer-events:none!important}
 body.role-interactive_viewer .interactive-readonly-save svg{opacity:.65}
 body.role-interactive_viewer .interactive-readonly-save:hover{background:#e7ebef!important;color:#8994a0!important;transform:none!important}
+
+.task-form-loading{min-height:180px;display:grid;place-items:center;color:#64788b;font-size:14px}
+
