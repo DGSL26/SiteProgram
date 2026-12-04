@@ -904,3 +904,7 @@ body.compact-device .task-reason-head,body.compact-device .task-reason-cell{disp
 /* Equal-width schedule data columns on desktop, with room for task names and actions. */
 body:not(.compact-device) .task-grid:not(.has-delay){grid-template-columns:minmax(200px,2.4fr) repeat(5,minmax(78px,1fr)) 68px;gap:10px}
 body:not(.compact-device) .task-grid.has-delay{grid-template-columns:minmax(200px,2.4fr) repeat(6,minmax(74px,1fr)) 68px;gap:10px}
+
+/* Center the Days delayed heading and values in their column on desktop. */
+body:not(.compact-device) .task-head.has-delay>span:nth-child(7){text-align:center!important}
+body:not(.compact-device) .task-row.has-delay>span:nth-child(7){display:flex!important;justify-content:center!important;align-items:center!important;text-align:center!important}
