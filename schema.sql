@@ -10,7 +10,7 @@ create table if not exists public.projects (
 create table if not exists public.project_members (
   project_id uuid not null references public.projects(id) on delete cascade,
   user_id uuid not null references auth.users(id) on delete cascade,
-  role text not null default 'editor' check (role in ('admin','editor','viewer')),
+  role text not null default 'editor' check (role in ('admin','editor','viewer','phone_viewer','interactive_viewer')),
   primary key (project_id, user_id)
 );
 

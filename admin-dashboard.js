@@ -1,6 +1,6 @@
 (() => {
   const escAdmin = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const roleNames = { editor: 'Full access', viewer: 'View only', phone_viewer: 'Phone view' };
+  const roleNames = { editor: 'Full access', viewer: 'View only', phone_viewer: 'Phone view', interactive_viewer: 'Interactive view only' };
   let usersCache = [], activityCache = [], selectedActivityUserId = '', activityVisibleLimit = 100, busy = false;
 
   async function invoke(action, payload = {}) {
@@ -19,7 +19,7 @@
         <form class="admin-create-form" data-admin-create>
           <label>Email address<input type="email" name="email" autocomplete="off" required placeholder="name@example.com"></label>
           <label>Permanent password<span class="admin-password-input"><input type="password" name="password" autocomplete="new-password" minlength="10" required placeholder="At least 10 characters"><button class="admin-password-toggle" type="button" data-password-toggle aria-label="Show password" title="Show password"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></span></label>
-          <label>Access level<select name="role"><option value="editor">Full access — can view and edit</option><option value="viewer">View only — can see all sections</option><option value="phone_viewer">Phone view — Overview, Subcontractors and Site Map</option></select></label>
+          <label>Access level<select name="role"><option value="editor">Full access — can view and edit</option><option value="viewer">View only — can see all sections</option><option value="phone_viewer">Phone view — Overview, Subcontractors and Site Map</option><option value="interactive_viewer">Interactive view only — all sections, no changes saved</option></select></label>
           <button class="btn primary" type="submit">Create account</button>
         </form>
       </section>

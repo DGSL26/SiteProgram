@@ -1,0 +1,7 @@
+SiteProgram — Interactive view only
+
+Upload the changed app files to the existing repository, keeping their folders. Run interactive-view-only.sql in the Supabase SQL Editor before assigning this access level.
+
+The siteprogram-admin Edge Function was not in the supplied project ZIP, so this package does not replace it. Before assigning this role, add interactive_viewer to the role allow-lists in its create_user and set_role actions, and add its display label in roleLabel. The exact changes are provided in the chat response.
+
+Interactive view only can open the same screens and dialogs as Full access, but database writes, RPC writes, Edge Function actions, and email sends are blocked. The Users & activity tab stays hidden.
