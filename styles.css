@@ -866,3 +866,11 @@ button.task-progress-ring:focus-visible{outline:2px solid #0f9299;outline-offset
 .task-progress-ring.is-complete .task-progress-value-ring{stroke:#8796a4}
 .task-progress-ring.is-complete .task-progress-segment{stroke:#d0d8df}.task-progress-ring.is-complete .task-progress-segment.is-filled{stroke:#8796a4}
 .task-progress-ring.is-complete .task-progress-percent{color:#5e6b78}
+/* Faster, quieter task progress interaction. */
+.task-progress-auth-status{margin:8px 0 2px;color:#607287;font-size:13px;text-align:center}
+.task-progress-step{touch-action:manipulation;transition:none}
+@media(max-width:900px),(max-device-width:1024px),(hover:none) and (pointer:coarse){
+  .task-progress-complete{display:inline-flex;width:auto;min-height:36px;margin:10px 0 0 auto;padding:7px 11px;border:1px solid #d5dee5;border-radius:8px;background:#f7f9fa;color:#637386;font-size:13px;font-weight:600;box-shadow:none}
+  .task-progress-complete:hover:not(:disabled){background:#eef2f5;color:#46576a}
+  .task-progress-complete:disabled{opacity:.55}
+}
