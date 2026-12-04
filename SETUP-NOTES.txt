@@ -1,1 +1,1 @@
-Deploy these changed files to the SiteProgram GitHub Pages repository. Run the phone task progress SQL provided in the chat in the correct SiteProgram Supabase project. Phone percentage controls require the existing authorized phone passkey setup.
+Deploy these changed app files to GitHub Pages. The progress ring is visible on mobile linked-sequence task cards. Editing requires a phone set up through the existing passkey setup link and the Supabase progress RPC from the chat.

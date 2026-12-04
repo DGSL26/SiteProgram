@@ -826,7 +826,7 @@ body:not(.compact-device) .friday-row.missing-email-recipient{padding-left:14px}
 
 .lookahead-report-action-buttons{display:flex;justify-content:flex-end;gap:8px}.lookahead-print-help{margin:8px 0 0;color:var(--muted);font-size:11px;text-align:right}.lookahead-printing .lookahead-print-help{display:none!important}
 
-/* Linked-sequence task progress ring and double-click stepper (desktop only). */
+/* Linked-sequence task progress ring and single-tap editor. */
 @media(min-width:761px){.step.sequence-task-link{position:relative;padding-right:58px}.sequence-branch-task.step{padding-right:58px}}
 .task-progress-ring{position:absolute;top:9px;right:9px;display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--ink,#14263e);cursor:pointer;z-index:2}
 .task-progress-ring svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
@@ -845,20 +845,6 @@ button.task-progress-ring:focus-visible{outline:2px solid #0f9299;outline-offset
 .task-progress-step:disabled{opacity:.42;cursor:not-allowed}
 .task-progress-stepper strong{text-align:center;font-size:23px;font-variant-numeric:tabular-nums}
 .task-progress-popover>small{display:block;margin-top:8px;color:#607287;font-size:10px;text-align:center}
-.task-progress-complete{display:block;width:100%;margin-top:10px;padding:10px 12px;border:0;border-radius:8px;background:#0f9299;color:#fff;font:inherit;font-weight:700;cursor:pointer}
-.task-progress-complete:hover:not(:disabled){background:#087d84}
-.task-progress-complete:disabled{opacity:.45;cursor:not-allowed}
-@media(max-width:760px),(max-device-width:760px){
-  .step.sequence-task-link.has-task-progress,.sequence-branch-task.step.has-task-progress{padding-right:54px}
-  .task-progress-ring{top:8px;right:8px;width:36px;height:36px}
-  .task-progress-percent{font-size:9px}
-  .task-progress-popover{top:auto!important;right:12px!important;bottom:calc(env(safe-area-inset-bottom,0px) + 82px)!important;left:12px!important;width:auto!important;padding:16px;border-radius:16px;box-shadow:0 12px 34px #14263e38}
-  .task-progress-popover-head{font-size:15px}
-  .task-progress-stepper{grid-template-columns:52px 1fr 52px;gap:14px}
-  .task-progress-step{width:52px;height:52px;border-radius:12px;font-size:27px}
-  .task-progress-stepper strong{font-size:26px}
-  .task-progress-complete{min-height:48px;font-size:15px}
-}
 .task-progress-complete{display:block;width:100%;margin-top:10px;padding:10px 12px;border:0;border-radius:8px;background:#0f9299;color:#fff;font:inherit;font-weight:700;cursor:pointer}
 .task-progress-complete:hover:not(:disabled){background:#087d84}
 .task-progress-complete:disabled{opacity:.45;cursor:not-allowed}
