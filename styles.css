@@ -900,3 +900,7 @@ body:not(.compact-device) .task-head .task-reason-head{text-align:left}
 body:not(.compact-device) .task-row .task-reason-cell{display:block;min-width:0;overflow-wrap:anywhere;text-align:left;color:#40536a;font-size:11px}
 body:not(.compact-device) .task-row.has-delay>span:nth-child(7){display:flex;justify-content:center;align-items:center;text-align:center}
 body.compact-device .task-reason-head,body.compact-device .task-reason-cell{display:none!important}
+
+/* Equal-width schedule data columns on desktop, with room for task names and actions. */
+body:not(.compact-device) .task-grid:not(.has-delay){grid-template-columns:minmax(200px,2.4fr) repeat(5,minmax(78px,1fr)) 68px;gap:10px}
+body:not(.compact-device) .task-grid.has-delay{grid-template-columns:minmax(200px,2.4fr) repeat(6,minmax(74px,1fr)) 68px;gap:10px}
