@@ -1,1 +1,1 @@
-Deploy the files in this ZIP to the SiteProgram GitHub Pages repository. In the correct SiteProgram Supabase project, run the migration SQL supplied in the chat before using task progress. The progress ring and editor are desktop-only; phone layout is unchanged.
+Deploy these changed files to the SiteProgram GitHub Pages repository. Run the phone task progress SQL provided in the chat in the correct SiteProgram Supabase project. Phone percentage controls require the existing authorized phone passkey setup.
