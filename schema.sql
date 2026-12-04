@@ -34,6 +34,7 @@ create table if not exists public.schedule_tasks (
   description text not null default '',
   planned_start date not null,
   duration_days integer not null check (duration_days > 0),
+  delay_recovery_days integer not null default 0 check (delay_recovery_days >= 0),
   status text not null default 'planned' check (status in ('planned','in_progress','complete','blocked')),
   actual_finish date,
   notes text not null default '',
