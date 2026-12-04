@@ -1,4 +1,4 @@
-const LIVE_GUEST_TASK_COLUMNS='id,project_id,subcontractor_id,zone,title,description,planned_start,duration_days,status,actual_start,actual_finish,baseline_start,baseline_finish,days_delayed,delay_type,duration_extension_days,delay_reason,start_date_overridden,map_block_keys,archived_at,archive_reason';
+const LIVE_GUEST_TASK_COLUMNS='id,project_id,subcontractor_id,zone,title,description,planned_start,duration_days,status,actual_start,actual_finish,baseline_start,baseline_finish,days_delayed,delay_type,duration_extension_days,delay_recovery_days,progress_percent,delay_reason,start_date_overridden,map_block_keys,archived_at,archive_reason';
 let liveChannel=null,liveProjectId=null,liveRoleKey='',liveRefreshTimer=null,liveRetryTimer=null,liveRefreshBusy=false,liveRefreshPending=false,liveRetryCount=0,liveRenderPending=false,livePendingScrollState=null,livePendingWindowY=0,livePendingTradeZones=[];
 const LIVE_COMMON_TABLES=['subcontractors','schedule_tasks','task_dependencies','schedule_sequences','project_holidays','schedule_branches'];
 const LIVE_MEMBER_TABLES=['schedule_recipients','schedule_import_warnings'];

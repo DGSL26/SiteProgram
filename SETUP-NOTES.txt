@@ -1,9 +1,1 @@
-SiteProgram — Interactive view only + delay recovery
-
-Upload the changed app files to the existing repository, keeping their folders. Run interactive-view-only.sql in the correct SiteProgram Supabase project before assigning this access level.
-
-Before using “Reduce delay by”, add the delay_recovery_days column with the SQL migration provided in the chat. The schema.sql files also include the column for new installations.
-
-The siteprogram-admin Edge Function was not in the supplied project ZIP, so this package does not replace it. The complete updated function is provided as plain text in the chat. Update the deployed siteprogram-admin function before assigning interactive_viewer.
-
-Interactive view only can open the same screens and dialogs as Full access, but database writes, RPC writes, Edge Function actions, and email sends are blocked. The Users & activity tab stays hidden.
+Deploy the files in this ZIP to the SiteProgram GitHub Pages repository. In the correct SiteProgram Supabase project, run the migration SQL supplied in the chat before using task progress. The progress ring and editor are desktop-only; phone layout is unchanged.
