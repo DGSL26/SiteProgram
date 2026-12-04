@@ -892,3 +892,11 @@ body:not(.compact-device) .delay-adjustment-card .edit-delay-counter button{widt
 body:not(.compact-device) .delay-adjustment-card .edit-delay-counter input[type=number]{width:64px;appearance:textfield;-moz-appearance:textfield}
 body:not(.compact-device) .delay-adjustment-card .edit-delay-counter input[type=number]::-webkit-inner-spin-button,body:not(.compact-device) .delay-adjustment-card .edit-delay-counter input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 body:not(.compact-device) .delay-adjustment-card .edit-delay-counter small{white-space:nowrap}
+
+/* Desktop schedule reason column added between Status and Days delayed. */
+body:not(.compact-device) .task-grid:not(.has-delay){grid-template-columns:minmax(180px,1.55fr) minmax(88px,.72fr) minmax(88px,.72fr) minmax(70px,.52fr) minmax(72px,.58fr) minmax(92px,.78fr) 60px;gap:6px}
+body:not(.compact-device) .task-grid.has-delay{grid-template-columns:minmax(170px,1.4fr) minmax(84px,.68fr) minmax(84px,.68fr) minmax(68px,.5fr) minmax(68px,.5fr) minmax(88px,.72fr) minmax(65px,.42fr) 60px;gap:6px}
+body:not(.compact-device) .task-head .task-reason-head{text-align:left}
+body:not(.compact-device) .task-row .task-reason-cell{display:block;min-width:0;overflow-wrap:anywhere;text-align:left;color:#40536a;font-size:11px}
+body:not(.compact-device) .task-row.has-delay>span:nth-child(7){display:flex;justify-content:center;align-items:center;text-align:center}
+body.compact-device .task-reason-head,body.compact-device .task-reason-cell{display:none!important}
