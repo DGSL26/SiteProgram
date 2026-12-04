@@ -1,1 +1,7 @@
-Deploy these changed app files to GitHub Pages. Completed-task progress rings are grey; all phone task cards show progress, while editing remains limited to phones registered through the passkey setup.
+Phone passkey progress ring update
+
+Upload app.js, phone-passkey.js, styles.css, and index.html to the SiteProgram GitHub Pages repository.
+
+Before using the rings on phones, run the verify_phone_task_update_authorization SQL provided in the chat in the correct Supabase project. Keep the existing update_phone_task_progress RPC and phone authorization setup in place.
+
+The ring is visible to all phone users. Tapping it requests the passkey; only an account with phone task update authorization can open the progress controls. Completed rings are muted grey and the percentage sits inside a padded centre.
