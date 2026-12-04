@@ -1,1 +1,1 @@
-Deploy these changed app files to GitHub Pages. The progress ring is visible on mobile linked-sequence task cards. Editing requires a phone set up through the existing passkey setup link and the Supabase progress RPC from the chat.
+Deploy these changed app files to GitHub Pages. Completed-task progress rings are grey; all phone task cards show progress, while editing remains limited to phones registered through the passkey setup.

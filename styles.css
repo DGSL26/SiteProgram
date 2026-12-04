@@ -827,13 +827,13 @@ body:not(.compact-device) .friday-row.missing-email-recipient{padding-left:14px}
 .lookahead-report-action-buttons{display:flex;justify-content:flex-end;gap:8px}.lookahead-print-help{margin:8px 0 0;color:var(--muted);font-size:11px;text-align:right}.lookahead-printing .lookahead-print-help{display:none!important}
 
 /* Linked-sequence task progress ring and single-tap editor. */
-@media(min-width:761px){.step.sequence-task-link{position:relative;padding-right:58px}.sequence-branch-task.step{padding-right:58px}}
-.task-progress-ring{position:absolute;top:9px;right:9px;display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--ink,#14263e);cursor:pointer;z-index:2}
+@media(min-width:761px){.step.sequence-task-link{position:relative;padding-right:62px}.sequence-branch-task.step{padding-right:62px}}
+.task-progress-ring{position:absolute;top:8px;right:8px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--ink,#14263e);cursor:pointer;z-index:2}
 .task-progress-ring svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .task-progress-track,.task-progress-value-ring{fill:none;stroke-width:4}
 .task-progress-track{stroke:#dbe5eb}
 .task-progress-value-ring{stroke:#0f9299;stroke-linecap:round;stroke-dasharray:106.81;transform:rotate(-90deg);transform-origin:22px 22px;transition:stroke-dashoffset .18s ease}
-.task-progress-percent{position:relative;font-size:9px;font-weight:750;line-height:1;pointer-events:none}
+.task-progress-percent{position:relative;display:grid;place-items:center;width:100%;height:100%;font-size:8px;font-weight:750;letter-spacing:-.35px;line-height:1;white-space:nowrap;pointer-events:none}
 button.task-progress-ring:hover{transform:scale(1.05);filter:brightness(.98)}
 button.task-progress-ring:focus-visible{outline:2px solid #0f9299;outline-offset:3px}
 .task-progress-popover{position:fixed;z-index:2500;width:208px;padding:12px;border:1px solid #c9d6df;border-radius:10px;background:#fff;box-shadow:0 10px 28px #14263e2e;color:#14263e;font-family:inherit}
@@ -849,9 +849,8 @@ button.task-progress-ring:focus-visible{outline:2px solid #0f9299;outline-offset
 .task-progress-complete:hover:not(:disabled){background:#087d84}
 .task-progress-complete:disabled{opacity:.45;cursor:not-allowed}
 @media(max-width:760px),(max-device-width:760px){
-  .step.sequence-task-link.has-task-progress,.sequence-branch-task.step.has-task-progress{padding-right:54px}
-  .task-progress-ring{top:8px;right:8px;width:36px;height:36px}
-  .task-progress-percent{font-size:9px}
+  .step.sequence-task-link.has-task-progress,.sequence-branch-task.step.has-task-progress{padding-right:56px}
+  .task-progress-ring{top:8px;right:8px;width:42px;height:42px}
   .task-progress-popover{top:auto!important;right:12px!important;bottom:calc(env(safe-area-inset-bottom,0px) + 82px)!important;left:12px!important;width:auto!important;padding:16px;border-radius:16px;box-shadow:0 12px 34px #14263e38}
   .task-progress-popover-head{font-size:15px}
   .task-progress-stepper{grid-template-columns:52px 1fr 52px;gap:14px}
@@ -859,3 +858,6 @@ button.task-progress-ring:focus-visible{outline:2px solid #0f9299;outline-offset
   .task-progress-stepper strong{font-size:26px}
   .task-progress-complete{min-height:48px;font-size:15px}
 }
+.task-progress-ring.is-complete .task-progress-track{stroke:#d0d8df}
+.task-progress-ring.is-complete .task-progress-value-ring{stroke:#8796a4}
+.task-progress-ring.is-complete .task-progress-percent{color:#5e6b78}
