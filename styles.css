@@ -884,3 +884,11 @@ button.task-progress-ring:focus-visible{outline:2px solid #0f9299;outline-offset
 .task-progress-complete-secondary:hover:not(:disabled){background:#eef2f5;color:#46576a}
 .task-progress-complete-secondary:disabled{opacity:.5}
 @media(max-width:760px),(max-device-width:760px){.task-progress-save{min-height:48px;font-size:15px}.task-progress-complete-secondary{min-height:38px;margin-top:8px;font-size:13px}}
+
+/* Keep delay adjustments aligned and use only the explicit plus/minus controls on desktop. */
+body:not(.compact-device) .delay-adjustment-card{grid-template-columns:38px minmax(130px,1fr) 250px}
+body:not(.compact-device) .delay-adjustment-card .edit-delay-counter{display:grid;grid-template-columns:32px 64px 32px minmax(70px,1fr);align-items:center;gap:7px;width:250px}
+body:not(.compact-device) .delay-adjustment-card .edit-delay-counter button{width:32px}
+body:not(.compact-device) .delay-adjustment-card .edit-delay-counter input[type=number]{width:64px;appearance:textfield;-moz-appearance:textfield}
+body:not(.compact-device) .delay-adjustment-card .edit-delay-counter input[type=number]::-webkit-inner-spin-button,body:not(.compact-device) .delay-adjustment-card .edit-delay-counter input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+body:not(.compact-device) .delay-adjustment-card .edit-delay-counter small{white-space:nowrap}
