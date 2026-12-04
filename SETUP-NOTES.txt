@@ -1,7 +1,5 @@
-Phone passkey progress ring update
+Phone progress ring update
 
 Upload app.js, phone-passkey.js, styles.css, and index.html to the SiteProgram GitHub Pages repository.
 
-Before using the rings on phones, run the verify_phone_task_update_authorization SQL provided in the chat in the correct Supabase project. Keep the existing update_phone_task_progress RPC and phone authorization setup in place.
-
-The ring is visible to all phone users. Tapping it requests the passkey; only an account with phone task update authorization can open the progress controls. Completed rings are muted grey and the percentage sits inside a padded centre.
+Phone rings are smaller and thinner with a compact percentage label. The editor enables its controls directly after the registered passkey check succeeds. Completed tasks remain grey.
