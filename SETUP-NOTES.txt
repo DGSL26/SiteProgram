@@ -1,5 +1,5 @@
-Phone progress ring update
+Phone segmented progress ring update
 
 Upload app.js, phone-passkey.js, styles.css, and index.html to the SiteProgram GitHub Pages repository.
 
-Phone rings are smaller and thinner with a compact percentage label. The editor enables its controls directly after the registered passkey check succeeds. Completed tasks remain grey.
+This update changes only the phone progress ring appearance to ten separated progress segments and reduces the 100% label size. Laptop ring styling is unchanged. Completed tasks remain grey.
