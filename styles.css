@@ -908,3 +908,7 @@ body:not(.compact-device) .task-grid.has-delay{grid-template-columns:minmax(200p
 /* Center the Days delayed heading and values in their column on desktop. */
 body:not(.compact-device) .task-head.has-delay>span:nth-child(7){text-align:center!important}
 body:not(.compact-device) .task-row.has-delay>span:nth-child(7){display:flex!important;justify-content:center!important;align-items:center!important;text-align:center!important}
+
+/* Center Reason within its equal-width data column for balanced spacing. */
+body:not(.compact-device) .task-head .task-reason-head{text-align:center!important}
+body:not(.compact-device) .task-row .task-reason-cell{display:flex!important;justify-content:center!important;align-items:center!important;text-align:center!important;overflow-wrap:anywhere}
