@@ -920,3 +920,7 @@ body.role-interactive_viewer .interactive-readonly-save:hover{background:#e7ebef
 
 .task-form-loading{min-height:180px;display:grid;place-items:center;color:#64788b;font-size:14px}
 
+
+
+/* Hidden-from-PDF task state: muted indigo on desktop; completed styling remains grey. */
+@media (min-width: 901px){#sequence .sequence-task-link.pdf-hidden:not(.completed){border-color:#687a9e!important;background:#fff!important}#sequence .sequence-task-link.pdf-hidden:not(.completed):hover,#sequence .sequence-task-link.pdf-hidden:not(.completed):focus-visible{border-color:#687a9e!important;background:#f7f8fc!important}#sequence .sequence-task-link.pdf-hidden:not(.completed).active,#sequence .sequence-task-link.pdf-hidden:not(.completed).active:hover,#sequence .sequence-task-link.pdf-hidden:not(.completed).active:focus-visible{border-color:#687a9e!important;background:#f0f2f9!important;color:var(--ink)!important;box-shadow:0 0 0 1px #687a9e22}#sequence .sequence-task-link.pdf-hidden:not(.completed).active:before{background:#687a9e!important}.sequence-hidden-label{display:inline-flex;align-items:center;gap:5px;width:max-content;padding:3px 8px;border:1px solid #dce1ed;border-radius:12px;background:#f0f2f9;color:#687a9e!important;font-size:11px!important;font-weight:700!important}.sequence-hidden-label svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}}
